@@ -165,9 +165,9 @@ This project is licensed under the MIT License.
 
 **Your Name**
 
-- GitHub: [@your-username](https://github.com/Rogerjaden)
+- GitHub: [@Roger Jaden](https://github.com/Rogerjaden)
 - Portfolio: [Live Website](https://rogerjaden-portfolio.onrender.com/)
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/rogerjaden384)
+- LinkedIn: [LinkedIn Profile](https://linkedin.com/in/rogerjaden384)
 
 ---
 
